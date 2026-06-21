@@ -21,14 +21,15 @@ The analysis tests four competing hypotheses from the energy-growth literature (
 **1. Data Cleaning and Preparation.R**
  
 - *Extraction and harmonization of 40 monthly macroeconomic and energy variables (2007–2024) from Eurostat, the ECB, the IMF and Entso-E.*
+
+**2. Analysis.R**
 - *Unit conversion, log-transformation, and X-13 seasonal adjustment (Findley, 1998) applied across all three countries.*
 - *Two-stage imputation of the missing 2007–2015 French wholesale energy price series, combining a structural linear regression with a Kalman Smoother following an auto-ARIMA model on the residuals.*
-**2. Analysis.R**
- 
 - *Augmented Dickey-Fuller and Johansen cointegration tests to assess stationarity and identify cointegrating relationships.*
 - *Fixed-coefficient Bayesian VAR (Minnesota Prior, Gibbs sampling) estimated on an 18-variable, 4-lag system.*
 - *Impulse Response Functions and Forecast Error Variance Decomposition computed across four Cholesky-ordered transmission channels (production/consumption, direct/inverse).*
 - *Time-Varying Parameter BVAR (Primiceri, 2005) estimated across eight country- and sector-specific models, with regime-specific IRFs for the 2012 sovereign debt crisis, the 2019 pre-crisis baseline, the 2020 Covid-19 shock, and the 2022 energy crisis.*
+
 ### Data Gathering
  
 - Macroeconomic indicators (employment, industrial production, retail sales, HICP, PPI, bond yields, REER, loans) were sourced from Eurostat, the ECB portal and the IMF.
